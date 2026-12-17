@@ -1,0 +1,14 @@
+# Thư viện cài bằng npm (tạo lại bằng npm install)
+node_modules/
+
+# Biến môi trường, mật khẩu: KHÔNG BAO GIỜ commit
+.env
+
+# File của IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Log sinh ra khi chạy
+*.log
+logs/
